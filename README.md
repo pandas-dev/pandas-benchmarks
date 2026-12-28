@@ -2,16 +2,16 @@
 
 ## Set up instructions
 
-Install the compilers needed to build pandas in the system:
+Install the compilers needed to build pandas on the system:
 
 ```shell
 apt install gcc g++
 ```
 
-Create a user to run the benchmarks, and clone this repository in its home.
+Create a user to run the benchmarks, and clone this repository in their home directory.
 
 Install [pixi](https://prefix.dev), which we use to manage the environment that runs
-asv. Note that the the environment to run the benchmarks is managed by asv and it is
+asv. Note that the environment to run the benchmarks is managed by asv and it is
 different from the pixi environment:
 
 ```shell
